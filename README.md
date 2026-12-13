@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I’m John Cherry
 
-<!--
-**cherryinatree/cherryinatree** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I develop games in Unity and C#. I like building the tools I need to test my games, too: I want to be able to isolate a mechanic, try it, and make it better without replaying an entire level.
 
-Here are some ideas to get you started:
+## Selected work
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Apocalypse Bunker · In development** — A first-person survival horror game in Unity. My work includes gameplay and tutorial systems, interactive bunker equipment, and a developer-only test mode for trying enemy behavior without running the campaign.
+- **Digi Kong · Released on Android in 2023** — An independent platformer I built in Unity and released on Google Play. It’s no longer available on the store.
+- **Laney Companion · In development** — A Python desktop app that puts AI chat beside project tools. It supports multiple model providers, screenshot attachments, and resizable workspaces.
+
+## Code on GitHub
+
+- [MyGitScripts](https://github.com/cherryinatree/MyGitScripts) — Reusable C# scripts for Unity projects.
+- [My-Tactics-Game](https://github.com/cherryinatree/My-Tactics-Game) — An earlier Unity tactics project.
