@@ -6,7 +6,7 @@ I develop games in Unity and C#. I like building the tools I need to test my gam
 
 - **Apocalypse Bunker · In development** — A first-person survival horror game in Unity. My work includes gameplay and tutorial systems, interactive bunker equipment, and a developer-only test mode for trying enemy behavior without running the campaign.
 - **Digi Kong · Released on Android in 2023** — An independent platformer I built in Unity and released on Google Play. It’s no longer available on the store.
-- **Laney Companion · In development** — A Python desktop app that puts AI chat beside project tools. It supports multiple model providers, screenshot attachments, and resizable workspaces.
+- **Companion App · In development** — A Python desktop app that puts AI chat beside project tools. It supports multiple model providers, screenshot attachments, and resizable workspaces.
 
 ## Code on GitHub
 
